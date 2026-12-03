@@ -245,7 +245,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   HorizontalSpeed: 4
   VerticalSpeed: 2
+  Signs: {fileID: 0}
   isStunned: 0
+  anim: {fileID: 7882537537685387619}
 --- !u!114 &8078993943672193582
 MonoBehaviour:
   m_ObjectHideFlags: 0

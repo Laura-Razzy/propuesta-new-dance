@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: e7ad1490347e068448f0354bb04201ea
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5346681897481977566
+    second: queenSHESRUNNING_0
+  - first:
+      213: -714265462868172308
+    second: queenSHESRUNNING_1
+  - first:
+      213: 4393260479964352190
+    second: queenSHESRUNNING_2
+  - first:
+      213: 8828630585123222132
+    second: queenSHESRUNNING_3
+  - first:
+      213: 7015915395280351022
+    second: queenSHESRUNNING_4
+  - first:
+      213: -3880809756008631539
+    second: queenSHESRUNNING_5
+  - first:
+      213: 327207159762299595
+    second: queenSHESRUNNING_6
+  - first:
+      213: -8000371878204202489
+    second: queenSHESRUNNING_7
+  - first:
+      213: -1443159426110875008
+    second: queenSHESRUNNING_8
+  - first:
+      213: 6862164930414093205
+    second: queenSHESRUNNING_9
+  - first:
+      213: 3662387077712538878
+    second: queenSHESRUNNING_10
+  - first:
+      213: 8453467170384712020
+    second: queenSHESRUNNING_11
+  - first:
+      213: -5855598553302767062
+    second: queenSHESRUNNING_12
+  - first:
+      213: 1601723169269271506
+    second: queenSHESRUNNING_13
+  - first:
+      213: 558213496879162790
+    second: queenSHESRUNNING_14
+  - first:
+      213: 6056437079787113507
+    second: queenSHESRUNNING_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: queenSHESRUNNING_0
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 0
+        width: 118
+        height: 201
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edebc6a9bda333a40800000000000000
+      internalID: 5346681897481977566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queenSHESRUNNING_1
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 191
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1a96a885b6616f0800000000000000
+      internalID: -714265462868172308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queenSHESRUNNING_2
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 0
+        width: 118
+        height: 201
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe890a412ff7fc30800000000000000
+      internalID: 4393260479964352190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queenSHESRUNNING_3
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 191
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4723b67bdb8958a70800000000000000
+      internalID: 8828630585123222132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queenSHESRUNNING_4
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 7
+        width: 118
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f21ed41e98d5160800000000000000
+      internalID: 7015915395280351022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queenSHESRUNNING_5
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 191
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d033c3c9618942ac0800000000000000
+      internalID: -3880809756008631539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queenSHESRUNNING_6
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 0
+        width: 118
+        height: 201
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcaa89d9d297a8400800000000000000
+      internalID: 327207159762299595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queenSHESRUNNING_7
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 191
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7022d902a28f8f090800000000000000
+      internalID: -8000371878204202489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queenSHESRUNNING_8
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 0
+        width: 118
+        height: 201
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a976ce52ed8fbe0800000000000000
+      internalID: -1443159426110875008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queenSHESRUNNING_9
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 191
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593a97b95ae4b3f50800000000000000
+      internalID: 6862164930414093205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queenSHESRUNNING_10
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 0
+        width: 118
+        height: 201
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc690d94a963d230800000000000000
+      internalID: 3662387077712538878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queenSHESRUNNING_11
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 191
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45115336a9fb05570800000000000000
+      internalID: 8453467170384712020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queenSHESRUNNING_12
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 0
+        width: 118
+        height: 201
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ae81bd32cbcbea0800000000000000
+      internalID: -5855598553302767062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queenSHESRUNNING_13
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 191
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dbcec47cb67a3610800000000000000
+      internalID: 1601723169269271506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queenSHESRUNNING_14
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 0
+        width: 118
+        height: 201
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5af46c73c2fb700800000000000000
+      internalID: 558213496879162790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queenSHESRUNNING_15
+      rect:
+        serializedVersion: 2
+        x: 1911
+        y: 191
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c07398f69cc0450800000000000000
+      internalID: 6056437079787113507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 62f9db8557ffcf74fb6bd874db6eb30f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      queenSHESRUNNING_0: 5346681897481977566
+      queenSHESRUNNING_1: -714265462868172308
+      queenSHESRUNNING_10: 3662387077712538878
+      queenSHESRUNNING_11: 8453467170384712020
+      queenSHESRUNNING_12: -5855598553302767062
+      queenSHESRUNNING_13: 1601723169269271506
+      queenSHESRUNNING_14: 558213496879162790
+      queenSHESRUNNING_15: 6056437079787113507
+      queenSHESRUNNING_2: 4393260479964352190
+      queenSHESRUNNING_3: 8828630585123222132
+      queenSHESRUNNING_4: 7015915395280351022
+      queenSHESRUNNING_5: -3880809756008631539
+      queenSHESRUNNING_6: 327207159762299595
+      queenSHESRUNNING_7: -8000371878204202489
+      queenSHESRUNNING_8: -1443159426110875008
+      queenSHESRUNNING_9: 6862164930414093205
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

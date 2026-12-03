@@ -8,6 +8,9 @@ public class InputHandler : MonoBehaviour
     [Header("Variables")]
     [SerializeField] private float CurrentBeat = 0;
     [SerializeField] private float TotalPoints = 0;
+    [SerializeField] GameObject Perfect;
+    [SerializeField] GameObject Great;
+    [SerializeField] GameObject Good;
     private float previousHorizontal;
     private float previousVertical;
     public enum INPUT
@@ -27,6 +30,7 @@ public class InputHandler : MonoBehaviour
     [Header("Componentes")]
     
     [SerializeField] GameObject gameManager;
+    public Animator anim;
     private DataManager dataManager;
     private BossUIManager bossUIManager;
     private EnergyManager energyManager;
@@ -41,6 +45,9 @@ public class InputHandler : MonoBehaviour
         dataManager = gameManager.GetComponent<DataManager>();
         transitionManager = gameManager.GetComponent<TransitionManager>();
         danceAudioManager = GetComponent<DanceAudioManager>();
+        Perfect.SetActive(false);
+        Great.SetActive(false);
+        Good.SetActive(false);
     }
 
     void Update()
@@ -52,7 +59,10 @@ public class InputHandler : MonoBehaviour
         else if (CurrentBeat > 1)
         {
             CurrentBeat = 0;
-            transform.position = new Vector3(-6.22f, -1.52f, 0);
+            transform.position = new Vector3(-2.5f, -1.5f, 0);
+            anim.SetBool("Idle", true);
+            anim.SetBool("Egyptian", false);
+            anim.SetBool("YMCA", false);
         }
         if (energyManager.MoveReady)
         {
@@ -65,27 +75,39 @@ public class InputHandler : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.D) || (Input.GetAxisRaw("DPadHorizontal") < 0 && previousHorizontal >= 0))
         {
-            transform.position = new Vector3(-6.22f, -1.52f, 0);
+            transform.position = new Vector3(-2.5f, -1.5f, 0);
+            anim.SetBool("Idle", true);
             InputDirection = INPUT.left;
             transform.Translate(-1, 0, 0);
+            anim.SetBool("Idle", false);
+            anim.SetBool("Egyptian", true);
         }
         if (Input.GetKeyDown(KeyCode.F) || (Input.GetAxisRaw("DPadVertical") < 0 && previousVertical >= 0))
         {
-            transform.position = new Vector3(-6.22f, -1.52f, 0);
+            transform.position = new Vector3(-2.5f, -1.5f, 0);
+            anim.SetBool("Idle", true);
             InputDirection = INPUT.down;
             transform.Translate(0, -1, 0);
+            anim.SetBool("Idle", false);
+            anim.SetBool("YMCA", true);
         }
         if (Input.GetKeyDown(KeyCode.J) || (Input.GetAxisRaw("DPadVertical") > 0 && previousVertical <= 0))
         {
-            transform.position = new Vector3(-6.22f, -1.52f, 0);
+            transform.position = new Vector3(-2.5f, -1.5f, 0);
+            anim.SetBool("Idle", true);
             InputDirection = INPUT.up;
             transform.Translate(0, 1, 0);
+            anim.SetBool("Idle", false);
+            anim.SetBool("YMCA", true);
         }
         if (Input.GetKeyDown(KeyCode.K) || (Input.GetAxisRaw("DPadHorizontal") > 0 && previousHorizontal <= 0))
         {
-            transform.position = new Vector3(-6.22f, -1.52f, 0);
+            transform.position = new Vector3(-2.5f, -1.5f, 0);
+            anim.SetBool("Idle", true);
             InputDirection = INPUT.right;
             transform.Translate(1, 0, 0);
+            anim.SetBool("Idle", false);
+            anim.SetBool("Egyptian", true);
         }
         UpdateInputArray(InputDirection);
         InputDirection = INPUT.empty;
@@ -117,19 +139,25 @@ public class InputHandler : MonoBehaviour
         if (timing < 0.25 || timing > 0.75)
         {
             PointsArray[0] = 100;
-            bossUIManager.PopUp(100);
+            Perfect.SetActive(false);
+            Great.SetActive(false);
+            Good.SetActive(true);
             danceAudioManager.notehitOneShot();
         }
         else if (timing < 0.45 || timing > 0.65)
         {
             PointsArray[0] = 200;
-            bossUIManager.PopUp(200);
+            Perfect.SetActive(false);
+            Great.SetActive(true);
+            Good.SetActive(false);
             danceAudioManager.notehitOneShot();
         }
         else
         {
             PointsArray[0] = 300;
-            bossUIManager.PopUp(300);
+            Perfect.SetActive(true);
+            Great.SetActive(false);
+            Good.SetActive(false);
             danceAudioManager.wellDoneOneShot();
         }
         /*
@@ -149,7 +177,7 @@ public class InputHandler : MonoBehaviour
         {
             for (int i = 0; i < PointsArray.Length; i++)
             {
-                TotalPoints += PointsArray[i];
+                dataManager.TotalPoints += PointsArray[i];
                 bossUIManager.TotalPointUpdate(TotalPoints);
                 transitionManager.SwitchToBeatEmUp();
                 dataManager.GameManagement.CurrentGGameState = MANAGER.GAMESTATE.BeatEmUp;

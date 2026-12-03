@@ -16,7 +16,7 @@ MonoBehaviour:
   Owner: 0
   hitboxData:
     damage: 10
-    width: 0.75
+    width: 3.5
     height: 0.5
     startingFrames: 10
     activeFrames: 8

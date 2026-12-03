@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 9696b152171a52247baad11c02275d78
+  - enabled: 1
     path: Assets/Scenes/BeatEmUp.unity
     guid: f3f86f19681291c499dd90f5597c224a
   - enabled: 1

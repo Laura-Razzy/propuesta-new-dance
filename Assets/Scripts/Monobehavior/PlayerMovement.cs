@@ -1,32 +1,33 @@
+
 using UnityEngine;
 
 public class PlayerMovement : MonoBehaviour
 {
     [Header("PLAYER MOVEMENT")]
 
-    #region Variables
-    [Header("Variables")]
-    [SerializeField] private float HorizontalSpeed = 4; 
+    [SerializeField] private float HorizontalSpeed = 4;
     [SerializeField] private float VerticalSpeed = 2;
-    private float HorizontalInput; 
-    private float VerticalInput;
-    public bool isStunned = false;
-    #endregion
 
-    #region Componentes
+    private float HorizontalInput;
+    private float VerticalInput;
+    [SerializeField] GameObject Signs;
+    public bool isStunned = false;
+    public Animator anim;
     private SpriteRenderer spriteRenderer;
-    #endregion
+    private Rigidbody2D rb;
 
     private void Awake()
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
+        rb = GetComponent<Rigidbody2D>();
     }
 
-    void Update()
+    private void Update()
     {
         if (!isStunned)
         {
-            HorizontalInput = Input.GetAxisRaw("Horizontal") * Time.deltaTime;
+            HorizontalInput = Input.GetAxisRaw("Horizontal");
+            VerticalInput = Input.GetAxisRaw("Vertical");
             if (HorizontalInput < 0)
             {
                 spriteRenderer.flipX = true;
@@ -34,10 +35,36 @@ public class PlayerMovement : MonoBehaviour
             else if (HorizontalInput > 0)
             {
                 spriteRenderer.flipX = false;
-            } 
-
-            VerticalInput = Input.GetAxisRaw("Vertical") * Time.deltaTime;
-            transform.Translate(HorizontalInput * HorizontalSpeed, VerticalInput * VerticalSpeed, 0);
+            }
         }
+        else
+        {
+            HorizontalInput = 0;
+            VerticalInput = 0;
+        }
+        if (HorizontalInput == 0 && VerticalInput == 0)
+        {
+            anim.SetBool("Idle", true);
+            anim.SetBool("Running", false);
+        }
+        else
+        {
+            anim.SetBool("Idle", false);
+            anim.SetBool("Running", true);
+        }
+        if (transform.position.y > -2.7)
+        {
+            Signs.SetActive(true);
+        }
+        else
+        {
+            Signs.SetActive(false);
+        }
+    }
+
+    private void FixedUpdate()
+    {
+        Vector2 Movement = new Vector2(HorizontalInput * HorizontalSpeed, VerticalInput * VerticalSpeed);
+        rb.MovePosition(rb.position + Movement * Time.fixedDeltaTime);
     }
 }

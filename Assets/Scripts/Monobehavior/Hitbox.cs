@@ -27,7 +27,7 @@ public class Hitbox : MonoBehaviour
     private void Start()
     {
         ParentOwnerAssign();
-        gameObject.GetComponent<SpriteRenderer>().color = Color.red;
+//        gameObject.GetComponent<SpriteRenderer>().color = Color.red;
         Collider.isTrigger = true;
         ActiveState = HITBOX.LAG.Startup;
         gameObject.transform.localScale = new Vector2(hitboxProperties.hitboxData.width, hitboxProperties.hitboxData.height);
@@ -67,17 +67,17 @@ public class Hitbox : MonoBehaviour
         switch (ActiveState)
         {
             case HITBOX.LAG.Startup:
-                gameObject.GetComponent<SpriteRenderer>().color = Color.red;
+//                gameObject.GetComponent<SpriteRenderer>().color = Color.red;
                 break;
 
             case HITBOX.LAG.Active:
                 Collider.isTrigger = true;
-                gameObject.GetComponent<SpriteRenderer>().color = Color.green;
+//                gameObject.GetComponent<SpriteRenderer>().color = Color.green;
                 break;
 
             case HITBOX.LAG.End:
                 Collider.isTrigger = false;
-                gameObject.GetComponent<SpriteRenderer>().color = Color.red;
+//                gameObject.GetComponent<SpriteRenderer>().color = Color.red;
                 break;
         }
         frameCount = 0;

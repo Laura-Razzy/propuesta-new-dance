@@ -1,3 +1,4 @@
+using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -10,7 +11,8 @@ public class PlayerCombat : MonoBehaviour
     [SerializeField] private GameObject playerHitboxPrefab;
     private PlayerMovement playerMovement;
     private DataManager dataManager;
-    private BossUIManager bossUIManager;
+    [SerializeField] private GameObject GameOverScreen;
+    [SerializeField] private TextMeshProUGUI HPText;
     private TransitionManager transitionManager;
     private AudioManager audioManager;
     public Animator anim;
@@ -21,11 +23,12 @@ public class PlayerCombat : MonoBehaviour
         audioManager = GetComponent<AudioManager>();
         playerMovement = GetComponent<PlayerMovement>();
         dataManager = GetComponent<DataManager>();
-//        bossUIManager = GameObject.Find("Canvas").GetComponent<BossUIManager>();
         transitionManager = GameObject.Find("Game Manager").GetComponent<TransitionManager>();
         dataManager = GameObject.Find("Game Manager").GetComponent<DataManager>();
         dataManager.GameManagement.PlayerHP = 50;
+        GameOverScreen.SetActive(false);
         Time.timeScale = 1;
+        HPText.text = "HP: " + dataManager.GameManagement.PlayerHP;
     }
 
     private void Update()
@@ -34,16 +37,18 @@ public class PlayerCombat : MonoBehaviour
         {
             if (Input.GetKeyDown("j") || Input.GetKeyDown("joystick button 0"))
             {
-                CreateHitbox(Resources.Load<HitboxScriptable>("Hitbox/Punch"), transform.position.x + 1, transform.position.y + 0.25f);
+                CreateHitbox(Resources.Load<HitboxScriptable>("Hitbox/Punch"), transform.position.x + 0.1f, transform.position.y + 0.5f);
                 anim.SetBool("Idle", false); 
+                anim.SetBool("Running", false); 
                 anim.SetBool("Egyptian", true);
                 audioManager.hitOneShot();
                 Debug.Log("Punch!");
             }
             if (Input.GetKeyDown("k") || Input.GetKeyDown("joystick button 1"))
             {
-                CreateHitbox(Resources.Load<HitboxScriptable>("Hitbox/Kick"), transform.position.x + 1, transform.position.y - 1);
+                CreateHitbox(Resources.Load<HitboxScriptable>("Hitbox/Kick"), transform.position.x + 0.25f, transform.position.y + 1f);
                 anim.SetBool("Idle", false); 
+                anim.SetBool("Running", false); 
                 Debug.Log("Kick!");
                 audioManager.hitOneShot();
                 anim.SetBool("YMCA", true);
@@ -53,7 +58,6 @@ public class PlayerCombat : MonoBehaviour
         {
             anim.SetBool("Egyptian", false);
             anim.SetBool("YMCA", false);
-            anim.SetBool("Idle", true); 
         }
     }
 
@@ -70,11 +74,13 @@ public class PlayerCombat : MonoBehaviour
         dataManager.GameManagement.PlayerHP -= DamageTaken;
         audioManager.damageOneShot();
         Debug.Log(dataManager.GameManagement.PlayerHP);
+        HPText.text = "HP: " + dataManager.GameManagement.PlayerHP;
         if (dataManager.GameManagement.PlayerHP <= 0)
         {
             Debug.Log("You Lose!");
             audioManager.deathOneShot();
-            Destroy(gameObject);
+            GameOverScreen.SetActive(true);
+            dataManager.playerLevel = 0;
             Time.timeScale = 0;
         }
     }
